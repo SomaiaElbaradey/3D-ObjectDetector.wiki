@@ -5,7 +5,7 @@ This guide outlines the steps to contribute to the project following the pre-def
 
 ### 1. Fork the Repository
 
-1. Navigate to the main repository on GitHub.
+1. Navigate to the main repository code.
 2. Click on the **Fork** button at the top right to create your own copy of the repository.
 
 ### 2. Add the Upstream Repository
