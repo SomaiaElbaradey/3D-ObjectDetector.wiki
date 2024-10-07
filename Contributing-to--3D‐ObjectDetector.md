@@ -1,4 +1,3 @@
-# Contributing to the Project
 
 ## Git Flow Guide
 
