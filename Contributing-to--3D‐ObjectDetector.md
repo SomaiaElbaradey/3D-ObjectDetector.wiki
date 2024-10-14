@@ -90,7 +90,10 @@ Rank **(3)**: Suggestion — optional improvements for consideration.
 
 Rank **(4)**: Praise — acknowledgment of good work.
 
-Do not approve the PR if you have a Rank 1 or Rank 2 comment. Otherwise, the PR can be approved.
-
-### - If a PR has received approvals from all team members but you believe it should not be merged yet, add the don't merge yet label.
+### - Do not approve the PR if you have a Rank 1 or Rank 2 comment. Otherwise, the PR can be approved.
+### - If a PR has received approvals from all team members but you believe it should not be merged yet, add the `don't merge yet` label.
 ### - If all team members have approved the PR without any critical comments, it's acceptable to merge it.
+
+
+
+
