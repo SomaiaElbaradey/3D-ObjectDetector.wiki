@@ -73,3 +73,24 @@ Once the `upstream/dev` branch is merged, and all required reviews and tests hav
 2. Merge the PR from `feat/{feat name}-base` to `upstream/production` after review.
 
 
+-----------------------------------------------------------------------------------------------------
+
+
+## Reviewing PRs
+Before reviewing a PR, make sure to check the PR labels and the issue description for context.
+
+## PR Comments Ranking
+### All comments **MUST** be ranked as follows:
+
+Rank **(1)**: Critical issue — this is incorrect, and changes are required before merging.
+
+Rank **(2)**: Pending clarification — waiting for the owner's response before proceeding.
+
+Rank **(3)**: Suggestion — optional improvements for consideration.
+
+Rank **(4)**: Praise — acknowledgment of good work.
+
+Do not approve the PR if you have a Rank 1 or Rank 2 comment. Otherwise, the PR can be approved.
+
+### - If a PR has received approvals from all team members but you believe it should not be merged yet, add the don't merge yet label.
+### - If all team members have approved the PR without any critical comments, it's acceptable to merge it.
